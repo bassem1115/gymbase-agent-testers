@@ -51,6 +51,17 @@ Web (the site in the phone's browser)
    name, touch targets under 48 dp / 44 pt), look at those controls on the screenshot. Report
    each kind once, with the screens where you saw it: minor, unless it stops a task.
 
+## Gymbase notes (this app)
+- Gymbase is a calorie tracker for Egyptian food with optional coaching, in Arabic and English, on the LIVE
+  service. Sign up ONLY with `e2e-agent-<persona>-<4 random digits>@example.com` and a password of 10+
+  characters. Never use any other address: these accounts are excluded from the owner's statistics.
+- A food photo for the AI: before opening the camera or gallery, run once
+  `adb push assets/gymbase/koshari.jpg /sdcard/Pictures/koshari.jpg && adb shell am broadcast -a android.intent.action.MEDIA_SCANNER_SCAN_FILE -d file:///sdcard/Pictures/koshari.jpg`
+  then pick it from the gallery. The estimate takes up to 30 seconds: wait before reporting it as stuck.
+- Trainers and clients connect only through an invite code; do not try to reach other people's data.
+- At the very end, delete the account (Me > Delete account) so no test data stays behind, and note
+  whether that worked.
+
 ## Final report
 Write both files with the Write tool (writing through the shell is blocked).
 1. `results/<persona>/report.md`
