@@ -90,6 +90,42 @@
     }
   },
   {
+    "id": "gb-mona",
+    "platform": "android",
+    "profile": "Personal trainer in Cairo, 30, switches between Arabic and English, checks every screen.",
+    "goal": "Sign up as a trainer, fill in the trainer profile (bio, phone), look at the empty client list and Attention Center, create an invite code, switch the app to Arabic and back, then delete the account.",
+    "locale": "en-US",
+    "geo": [
+      30.0444,
+      31.2357
+    ],
+    "device": {
+      "name": "Pixel 7, Android 14",
+      "profile": "pixel_7",
+      "android_api": 34,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "gb-youssef",
+    "platform": "android",
+    "profile": "Engineer in Giza, 27, English UI, small phone, impatient.",
+    "goal": "Finish onboarding, log two meals, open History and edit a past meal's time and portion, add a meal for yesterday, change the password, then delete the account.",
+    "locale": "en-US",
+    "geo": [
+      30.0131,
+      31.2089
+    ],
+    "device": {
+      "name": "Small phone, Android 12",
+      "profile": "Nexus 5",
+      "android_api": 31,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
+  },
+  {
     "id": "anna",
     "platform": "android",
     "profile": "Retired teacher, 68, low patience with jargon, uses large text.",
