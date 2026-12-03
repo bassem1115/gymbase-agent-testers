@@ -126,6 +126,42 @@
     }
   },
   {
+    "id": "gb-hassan",
+    "platform": "android",
+    "profile": "QA-minded developer in Cairo, 31, English UI, tries to break things.",
+    "goal": "Try a wrong password and Forgot password, sign up and finish onboarding, then turn the internet off (adb shell svc wifi disable; adb shell svc data disable) and try to log a meal and open History, turn it back on, try odd inputs (very long food names, 0 or 9999 grams, emoji), then delete the account.",
+    "locale": "en-US",
+    "geo": [
+      30.0444,
+      31.2357
+    ],
+    "device": {
+      "name": "Pixel 7, Android 14",
+      "profile": "pixel_7",
+      "android_api": 34,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "gb-salma",
+    "platform": "android",
+    "profile": "Nurse in Mansoura, 26, Arabic UI, logs the same meals every day.",
+    "goal": "Finish onboarding in Arabic, log a meal, save it as a saved meal and log it again from Saved meals at a different portion, add a supplement and log it, favourite a restaurant and log a dish from it, then delete the account.",
+    "locale": "ar-EG",
+    "geo": [
+      31.0409,
+      31.3785
+    ],
+    "device": {
+      "name": "Small phone, Android 12",
+      "profile": "Nexus 5",
+      "android_api": 31,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
+  },
+  {
     "id": "anna",
     "platform": "android",
     "profile": "Retired teacher, 68, low patience with jargon, uses large text.",

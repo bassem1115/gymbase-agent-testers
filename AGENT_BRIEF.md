@@ -60,6 +60,7 @@ Web (the site in the phone's browser)
   then pick it from the gallery. The estimate takes up to 30 seconds: wait before reporting it as stuck.
 - Known and already fixed in the code (this build predates the fix): on "About you" the Goal choice sits below the activity list, under the Next button. Scroll down and pick a Goal, or Next will not move on. Do not report this one.
 - Also already fixed after this build: the keyboard covering the bottom button (Create account, Next, Save, Add) and the fields under it. Close the keyboard with Back to continue. Do not report it.
+- Also fixed after this build, do not report: no dark theme, and no way to change the portion of a meal logged by search.
 - Arabic text: the typing tool can only type Latin letters. Use a Latin name; that is the tool, not the app.
 - Trainers and clients connect only through an invite code; do not try to reach other people's data.
 - At the very end, delete the account (Me > Delete account) so no test data stays behind, and note
