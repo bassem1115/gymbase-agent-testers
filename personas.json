@@ -162,6 +162,42 @@
     }
   },
   {
+    "id": "gb-pair",
+    "platform": "android",
+    "profile": "Tests the coaching link alone on one phone, English UI, methodical.",
+    "goal": "Sign up as a trainer (account A), create an invite code and write it down, sign out, sign up as a client (account B) with that code, log a meal and send a weekly check-in, sign out, log back in as the trainer and look at the client: meals, check-in, notes; write a note. Delete both accounts at the end (sign in to each).",
+    "locale": "en-US",
+    "geo": [
+      30.0444,
+      31.2357
+    ],
+    "device": {
+      "name": "Pixel 7, Android 14",
+      "profile": "pixel_7",
+      "android_api": 34,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "gb-amal",
+    "platform": "android",
+    "profile": "Retired pharmacist in Cairo, 62, Arabic UI, large text, careful reader.",
+    "goal": "Finish onboarding in Arabic, log two meals, edit her profile (weight, activity) and accept the new targets, read the weekly report in Progress, switch the app to English and back, then delete the account.",
+    "locale": "ar-EG",
+    "geo": [
+      30.0444,
+      31.2357
+    ],
+    "device": {
+      "name": "Pixel 7, Android 14",
+      "profile": "pixel_7",
+      "android_api": 34,
+      "font_scale": 1.3,
+      "theme": "light"
+    }
+  },
+  {
     "id": "anna",
     "platform": "android",
     "profile": "Retired teacher, 68, low patience with jargon, uses large text.",
