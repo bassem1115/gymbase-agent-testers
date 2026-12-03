@@ -54,6 +54,42 @@
     }
   },
   {
+    "id": "gb-omar",
+    "platform": "android",
+    "profile": "Accountant in Cairo, 35, English UI, careful and methodical, light theme.",
+    "goal": "Finish onboarding, then log a restaurant meal and a home food by search, change a portion, delete one meal, use a saved meal, and read the weekly progress report.",
+    "locale": "en-US",
+    "geo": [
+      30.0444,
+      31.2357
+    ],
+    "device": {
+      "name": "Pixel 7, Android 14",
+      "profile": "pixel_7",
+      "android_api": 34,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "gb-layla",
+    "platform": "android",
+    "profile": "Teacher in Alexandria, 48, Arabic only, uses large text, not technical.",
+    "goal": "Finish onboarding in Arabic, log her weight, add an InBody result and a progress photo, add a supplement, then check the Progress tab.",
+    "locale": "ar-EG",
+    "geo": [
+      31.2001,
+      29.9187
+    ],
+    "device": {
+      "name": "Small phone, Android 12",
+      "profile": "Nexus 5",
+      "android_api": 31,
+      "font_scale": 1.3,
+      "theme": "light"
+    }
+  },
+  {
     "id": "anna",
     "platform": "android",
     "profile": "Retired teacher, 68, low patience with jargon, uses large text.",
